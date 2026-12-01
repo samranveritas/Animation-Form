@@ -304,3 +304,47 @@ body {
   transform: rotate(-11deg) skewY(-41deg);
   transition-delay: 1.2s;
 }
+
+/* Copyright Footer */
+.copyright-footer {
+  position: fixed;
+  bottom: 16px;
+  left: 0;
+  width: 100%;
+  padding: 0 16px;
+  text-align: center;
+  z-index: 100;
+  pointer-events: none;
+}
+
+.copyright-footer p {
+  color: #8ea5b4;
+  font-size: 12px;
+  line-height: 1.6;
+  letter-spacing: 0.3px;
+}
+
+.copyright-footer a {
+  color: #00eeff;
+  font-weight: 600;
+  text-decoration: none;
+  pointer-events: auto;
+  transition: color 0.3s ease;
+}
+
+.copyright-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-height: 560px) {
+  .copyright-footer {
+    position: static;
+    padding: 12px 16px;
+    pointer-events: auto;
+  }
+
+  body {
+    flex-wrap: wrap;
+  }
+}
